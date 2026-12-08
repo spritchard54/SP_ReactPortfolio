@@ -10153,5 +10153,163 @@
       "collectionStatus": "Extended Collection",
       "owner": "CSP"
     }
+  },
+  {
+    "_id": {
+      "$oid": "6b185bc602ec9e5fd2669917"
+    },
+    "artist": "Milky Chance",
+    "albumName": "Mind the Moon",
+    "slug": "milky-chance-mind-the-moon",
+    "originalReleaseDate": {
+      "$date": "2019-11-15T00:00:00.000Z"
+    },
+    "releaseDatePrecision": "full",
+    "sides": {
+      "a": [
+        "Fado",
+        "Oh Mama",
+        "The Game"
+      ],
+      "b": [
+        "Rush (feat. Témé Tan)",
+        "Long Run",
+        "Daydreaming (feat. Tash Sultana)"
+      ],
+      "c": [
+        "We Didn't Make It to the Moon",
+        "Eden's House (feat. Ladysmith Black Mambazo)",
+        "Scarlet Paintings"
+      ],
+      "d": [
+        "Right From Here",
+        "Fallen",
+        "Window"
+      ]
+    },
+    "genre": [
+      "Rock",
+      "Pop",
+      "Electronic"
+    ],
+    "style": [
+      "Indie Rock",
+      "Indie Pop",
+      "Folk Rock",
+      "Alternative Rock",
+      "Reggae"
+    ],
+    "label": [
+      "Müggelig Records",
+      "BMG"
+    ],
+    "catalogNumber": "538534930",
+    "upc": "4050538534931",
+    "discogsLink": "",
+    "artwork": "https://res.cloudinary.com/dpir0th3m/image/upload/v1796757783/milky-chance_mind-the-moon_iox1x8",
+    "pressingStatus": {
+      "classification": "Original First Pressing",
+      "originalReleaseYear": 2019,
+      "vinylReleaseYear": 2019,
+      "isOriginalRelease": true,
+      "isFirstVinylPressing": true,
+      "isReissue": false,
+      "confidence": "Medium"
+    },
+    "pressing": {
+      "country": "US",
+      "released": "2019-11-15 (original release; exact manufacturing date unconfirmed)",
+      "format": "2 × LP, Album, Stereo",
+      "speed": "33 ⅓ RPM",
+      "color": "Black",
+      "weight": "",
+      "jacket": "Gatefold",
+      "pressingPlant": "GZ Media",
+      "masteringStudio": "",
+      "masteringEngineer": "Hans-Philipp Graf",
+      "cuttingEngineer": "",
+      "matrix": {
+        "sideA": {
+          "runout": "196045E1/A"
+        },
+        "sideB": {
+          "runout": "196045E2/A"
+        },
+        "sideC": {
+          "runout": "196045E3/A"
+        },
+        "sideD": {
+          "runout": "196045E4/A"
+        }
+      },
+      "notes": [
+        "Double-LP edition of Mind the Moon issued through Müggelig Records and BMG.",
+        "The spine displays catalog number 538534930 and the BMG logo.",
+        "The jacket barcode reads 4050538534931.",
+        "The Side D center label includes a 2019 Müggelig Records copyright credit and BMG Music identification.",
+        "The Side D center label also displays the number 4050538534934, which differs from the jacket barcode.",
+        "Side A runout reads 196045E1/A.",
+        "Side B runout reads 196045E2/A.",
+        "Side C runout reads 196045E3/A.",
+        "Side D runout reads 196045E4/A.",
+        "The four sequential matrix numbers are consistent with GZ Media's vinyl manufacturing conventions.",
+        "The E1, E2, E3, and E4 matrix identifiers correspond to the four sides of the double-LP configuration.",
+        "The shared 196045 matrix number indicates that all four sides belong to the same manufacturing project.",
+        "The GZ Media pressing-plant attribution is supported by the characteristic matrix numbering format.",
+        "The records were likely manufactured in the Czech Republic for distribution in the North American market.",
+        "Both records are standard black vinyl, as confirmed by the owner.",
+        "The album is housed in a gatefold jacket.",
+        "Both records play at 33 ⅓ RPM.",
+        "The album contains twelve tracks distributed across four vinyl sides.",
+        "The catalog number, copyright date, and matrix inscriptions are consistent with the original 2019 vinyl release.",
+        "Original First Pressing classification is provisional because the original metalwork may have been reused for subsequent manufacturing runs.",
+        "The exact manufacturing date of this individual copy has not been established.",
+        "No exact Discogs release matching all four runout inscriptions has been independently verified."
+      ],
+      "manufacturedIn": "Czech Republic (likely)"
+    },
+    "condition": {
+      "media": "",
+      "sleeve": ""
+    },
+    "purchase": {
+      "price": 22,
+      "date": {
+        "$date": "2026-11-29T00:00:00.000Z"
+      },
+      "location": "Main Street Music",
+      "purchaseCondition": "Used"
+    },
+    "userNotes": [
+      "Purchased used at Main Street Music on November 29, 2026, for $22.00.",
+      "Mind the Moon is the third studio album by German musical group Milky Chance, originally released on November 15, 2019.",
+      "Milky Chance originated in Kassel, Germany, and was founded by Clemens Rehbein and Philipp Dausch.",
+      "Rehbein and Dausch met while attending school in Kassel and developed their musical partnership before achieving international success.",
+      "The group achieved its international breakthrough with Stolen Dance, originally released in 2013.",
+      "Mind the Moon follows the group's first two studio albums, Sadnecessary (2013) and Blossom (2017).",
+      "The album was released through Müggelig Records and BMG, reflecting the band's continued development as an internationally established recording act.",
+      "The album blends indie rock, folk, reggae, electronic production, and dance-oriented rhythms.",
+      "Milky Chance worked with producer Tobias Kuhn during the development of the album.",
+      "The album features mixing contributions from Rob Kinelski, who is also known for his work with Billie Eilish.",
+      "The album opens with Fado, a song whose title references the traditional Portuguese musical genre.",
+      "Rush features Belgian-Congolese musician Témé Tan, whose music incorporates African rhythms and electronic production.",
+      "Daydreaming features Australian multi-instrumentalist and singer-songwriter Tash Sultana.",
+      "The collaboration with Tash Sultana brings additional psychedelic and instrumental textures to the album.",
+      "Eden's House features South African vocal group Ladysmith Black Mambazo.",
+      "Ladysmith Black Mambazo achieved widespread international recognition through their contributions to Paul Simon's 1986 album Graceland.",
+      "The collaborations with Témé Tan, Tash Sultana, and Ladysmith Black Mambazo reflect the album's international musical influences.",
+      "Mind the Moon reached number 23 on the German albums chart.",
+      "The album contains twelve tracks with a total running time of approximately 44 minutes.",
+      "Despite its relatively short running time, the vinyl edition is distributed across two LPs with three tracks per side.",
+      "The double-LP configuration provides additional physical space for the grooves compared with fitting the entire album onto a single LP, although this does not automatically guarantee superior sound quality.",
+      "GZ Media, the probable manufacturer of this pressing, operates a major vinyl manufacturing facility in Loděnice, Czech Republic.",
+      "The sequential GZ Media matrix inscriptions provide useful physical identifiers for distinguishing this edition from other regional vinyl releases.",
+      "This copy retains the gatefold jacket and both original-style black vinyl records.",
+      "This is the first album cataloged using the purchaseCondition property, which distinguishes albums purchased new from those purchased used."
+    ],
+    "ownership": {
+      "collectionStatus": "My Collection",
+      "owner": null
+    }
   }
 ]
