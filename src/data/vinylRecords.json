@@ -10311,5 +10311,161 @@
       "collectionStatus": "My Collection",
       "owner": null
     }
+  },
+  {
+    "_id": {
+      "$oid": "6b197bb302ec9e5fd2669918"
+    },
+    "artist": "Oliver Tree",
+    "albumName": "Ugly Is Beautiful",
+    "slug": "oliver-tree-ugly-is-beautiful",
+    "originalReleaseDate": {
+      "$date": "2020-07-17T00:00:00.000Z"
+    },
+    "releaseDatePrecision": "full",
+    "sides": {
+      "a": [
+        "Me, Myself & I",
+        "1993 (feat. Little Ricky ZR3)",
+        "Cash Machine",
+        "Let Me Down",
+        "Miracle Man",
+        "Bury Me Alive",
+        "Alien Boy"
+      ],
+      "b": [
+        "Joke's On You!",
+        "Again & Again",
+        "Waste My Time",
+        "Jerk",
+        "Hurt",
+        "Introspective",
+        "I'm Gone"
+      ]
+    },
+    "genre": [
+      "Rock",
+      "Pop",
+      "Electronic",
+      "Hip Hop"
+    ],
+    "style": [
+      "Alternative Rock",
+      "Alternative Pop",
+      "Indie Pop",
+      "Pop Rap",
+      "Dance-pop",
+      "Trap"
+    ],
+    "label": [
+      "Atlantic Records"
+    ],
+    "catalogNumber": "075678649998",
+    "upc": "075678649998",
+    "discogsLink": "",
+    "artwork": "https://res.cloudinary.com/dpir0th3m/image/upload/v1796832049/oliver-tree_ugly-is-beautiful_o2udvz",
+    "pressingStatus": {
+      "classification": "Colored Vinyl Variant",
+      "originalReleaseYear": 2020,
+      "vinylReleaseYear": null,
+      "isOriginalRelease": null,
+      "isFirstVinylPressing": null,
+      "isReissue": null,
+      "confidence": "Medium"
+    },
+    "pressing": {
+      "country": "US",
+      "released": "Unconfirmed (possibly 2022 yellow-vinyl edition)",
+      "format": "LP, Album, Colored Vinyl, Stereo",
+      "speed": "33 ⅓ RPM",
+      "color": "Opaque Yellow",
+      "weight": "",
+      "jacket": "Gatefold with 16-page Full-Color Booklet",
+      "pressingPlant": "Precision Record Pressing, Burlington, Ontario, Canada (probable)",
+      "masteringStudio": "",
+      "masteringEngineer": "Michelle Mancini",
+      "cuttingEngineer": "",
+      "matrix": {
+        "sideA": {
+          "runout": "Z1117DE1/A 1D88745 /1-628766-A"
+        },
+        "sideB": {
+          "runout": "Z1117DE2/B 1D88745 /1-628766-B"
+        }
+      },
+      "notes": [
+        "Opaque yellow-vinyl edition of Oliver Tree's debut studio album Ugly Is Beautiful.",
+        "The jacket spine displays the Atlantic Records name and catalog identifier 07567864998.",
+        "The printed jacket barcode reads 0 75678 64999 8.",
+        "Both center labels display catalog number 075678649998.",
+        "Both center labels include a 2020 Atlantic Recording Corporation copyright credit.",
+        "Both center labels explicitly state Manufactured in Canada.",
+        "Side A runout reads Z1117DE1/A, 1D88745, and /1-628766-A.",
+        "Side B runout reads Z1117DE2/B, 1D88745, and /1-628766-B.",
+        "The Z1117DE matrix identifier is also documented on the standard black-vinyl edition manufactured through GZ Media.",
+        "The 1-628766 inscriptions represent an additional Atlantic catalog identifier associated with the vinyl release.",
+        "The additional 1D88745 manufacturing identifier has not been conclusively decoded.",
+        "Precision Record Pressing in Burlington, Ontario, is a probable manufacturer based on the Canadian manufacturing credit and GZ-associated matrix inscriptions.",
+        "GZ Media is associated with the manufacturing project, although its exact role in producing this individual copy remains unconfirmed.",
+        "The record is pressed on uniform, bright opaque yellow vinyl, as confirmed by the owner's inspection and supplied photograph.",
+        "The record does not exhibit visible marbling or splatter effects.",
+        "The center labels feature full-color artwork incorporating flames, balloons, and Oliver Tree's distinctive visual persona.",
+        "The album is housed in a full-color gatefold jacket.",
+        "The original full-color booklet is present and contains sixteen pages when the front and back covers are included.",
+        "A translucent yellow limited edition was documented in 2020 with variant-specific barcode 075678647642.",
+        "A separate yellow-vinyl limited edition is documented for 2022 with the same variant-specific barcode.",
+        "The opaque appearance of this copy makes the documented 2022 yellow edition a plausible match.",
+        "The jacket barcode is also associated with the standard black-vinyl edition released in January 2021.",
+        "Variant-specific barcodes may have appeared on removable shrink-wrap stickers rather than directly on the jacket.",
+        "The original shrink-wrap and variant-specific barcode sticker are unavailable for verification.",
+        "The exact vinyl release year, limited-edition status, and first-pressing status remain unconfirmed.",
+        "No exact Discogs release matching the vinyl color and complete runout inscriptions has been independently verified."
+      ],
+      "manufacturedIn": "Canada"
+    },
+    "condition": {
+      "media": "",
+      "sleeve": ""
+    },
+    "purchase": {
+      "price": 16,
+      "date": {
+        "$date": "2026-11-29T00:00:00.000Z"
+      },
+      "location": "Main Street Music",
+      "purchaseCondition": "Used"
+    },
+    "userNotes": [
+      "Purchased used at Main Street Music on November 29, 2026, for $16.00.",
+      "Ugly Is Beautiful is the debut studio album by American singer, songwriter, producer, and multimedia artist Oliver Tree, released on July 17, 2020.",
+      "Oliver Tree was born Oliver Tree Nickell in Santa Cruz, California.",
+      "The album combines alternative rock, electronic music, hip hop, pop, and elements of punk and grunge.",
+      "Oliver Tree developed a distinctive artistic identity through his exaggerated bowl haircut, oversized clothing, unconventional music videos, and absurdist humor.",
+      "The album follows his earlier extended plays Alien Boy and Do You Feel Me?",
+      "Several songs from his earlier releases were incorporated into the debut album.",
+      "The album contains fourteen tracks, evenly distributed across two sides of a single vinyl record.",
+      "Oliver Tree contributed songwriting and production throughout the album.",
+      "Electronic music producer Whethan, whose real name is Ethan Snoreck, contributed to several tracks, including Me, Myself & I, 1993, Cash Machine, Let Me Down, and Hurt.",
+      "David Pramik contributed songwriting and production to several tracks, including Cash Machine, Miracle Man, and Jerk.",
+      "Electronic music producer Marshmello contributed songwriting and production to Jerk.",
+      "Little Ricky ZR3 appears as a featured performer on 1993.",
+      "Alien Boy was originally released in 2018 and helped establish Oliver Tree's distinctive musical and visual identity.",
+      "Hurt became one of Oliver Tree's signature songs, combining alternative-rock instrumentation with melodic electronic production.",
+      "The album's lyrical themes include insecurity, alienation, personal identity, frustration, and the contradictions of modern life.",
+      "The album credits Michelle Mancini for mastering and Mike Freesh for mixing.",
+      "Photographer Parker Day contributed to the album's distinctive visual presentation.",
+      "The album's visual aesthetic combines exaggerated fashion, surreal imagery, bright colors, and deliberately unconventional styling.",
+      "A deluxe edition titled Ugly Is Beautiful: Shorter, Thicker & Uglier followed in 2021.",
+      "The song Life Goes On, included on the deluxe edition, became a major viral success and introduced Oliver Tree to a wider international audience.",
+      "Ugly Is Beautiful has been issued in several vinyl configurations, including standard black, red, yellow, clear, and picture-disc editions.",
+      "This copy features opaque yellow vinyl, which visually complements the fiery yellow and orange imagery used throughout the album packaging.",
+      "The gatefold jacket and sixteen-page full-color booklet preserve the visual component of the album alongside its music.",
+      "The Canadian manufacturing credit and multiple matrix identifiers provide useful evidence for distinguishing this copy from other vinyl editions.",
+      "The original album release year is 2020, but the manufacturing year of this particular colored-vinyl copy remains unconfirmed."
+    ],
+    "ownership": {
+      "collectionStatus": "My Collection",
+      "owner": null
+    }
   }
 ]
