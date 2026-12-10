@@ -1,0 +1,12 @@
+$kind: http-request
+description: ""
+url: "{{baseUrl}}/api/albums"
+method: GET
+scripts:
+  - type: afterResponse
+    code: |-
+      const albums = pm.response.json();
+
+      console.log(`Total vinyl records: ${albums.length}`);
+    language: text/javascript
+order: 2000

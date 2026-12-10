@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/api/albums/:slug"
+method: DELETE
+pathVariables:
+  - key: slug
+    value: test-artist-test-album
+    description: ""
+order: 6000
