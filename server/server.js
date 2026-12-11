@@ -1,89 +1,161 @@
+import { MongoClient } from "mongodb";
 import express from "express";
-import vinylRecords from "../src/data/vinylRecords.json" with { type: "json" };
+import process from "node:process";
+
+const PORT = process.env.PORT || 3001;
+const MONGODB_URI = process.env.MONGODB_URI;
+const MONGODB_DB_NAME = process.env.MONGODB_DB_NAME;
+const client = new MongoClient(MONGODB_URI);
+
+const connectDB = async () => {
+  try {
+    await client.connect();
+    const db = client.db(MONGODB_DB_NAME);
+    await db.command({ ping: 1 });
+    console.log(`Successfully connected to MongoDB: ${MONGODB_DB_NAME}`);
+    return db;
+  } catch (error) {
+    console.error("Failed to connect to MongoDB");
+    throw error;
+  }
+};
 
 const app = express();
-const PORT = 3001;
 
 app.use(express.json());
-
-let albums = structuredClone(vinylRecords);
-
-console.log(`Total vinyl records ${albums.length}`);
 
 app.get("/api/health", (req, res) =>
   res.json({ status: "ok", message: "Vinyl API is running" }),
 );
 
-app.get("/api/albums", (req, res) => {
-  res.json(albums);
+app.get("/api/albums", async (req, res) => {
+  try {
+    const allAlbums = await albumsCollection.find().toArray();
+    res.json(allAlbums);
+  } catch (error) {
+    console.error("GET all albums failed:", error);
+    res.status(500).json({ message: "Could not retrieve albums." });
+  }
 });
 
-app.get("/api/albums/:slug", (req, res) => {
-  const slug = req.params.slug;
-  const selectedAlbum = albums.find((album) => album.slug === slug);
-  if (!selectedAlbum) {
-    return res.status(404).json({ message: "Album not found" });
+app.get("/api/albums/:slug", async (req, res) => {
+  try {
+    const slug = req.params.slug;
+    const selectedAlbum = await albumsCollection.findOne({ slug: slug });
+    if (!selectedAlbum) {
+      return res.status(404).json({ message: "Album not found" });
+    }
+    res.json(selectedAlbum);
+  } catch (error) {
+    console.error("GET album by slug failed:", error);
+    res.status(500).json({ message: "Could not retrieve the selected album." });
   }
-  res.json(selectedAlbum);
 });
 
-app.post("/api/albums", (req, res) => {
-  const newAlbum = req.body;
-  if (
-    !newAlbum ||
-    typeof newAlbum.artist !== "string" ||
-    newAlbum.artist.trim() === "" ||
-    typeof newAlbum.albumName !== "string" ||
-    newAlbum.albumName.trim() === "" ||
-    typeof newAlbum.slug !== "string" ||
-    newAlbum.slug.trim() === ""
-  ) {
-    return res
-      .status(400)
-      .json({ message: "Artist, album name and slug are required" });
+app.post("/api/albums", async (req, res) => {
+  try {
+    const newAlbum = req.body;
+    if (
+      !newAlbum ||
+      typeof newAlbum.artist !== "string" ||
+      newAlbum.artist.trim() === "" ||
+      typeof newAlbum.albumName !== "string" ||
+      newAlbum.albumName.trim() === "" ||
+      typeof newAlbum.slug !== "string" ||
+      newAlbum.slug.trim() === ""
+    ) {
+      return res
+        .status(400)
+        .json({ message: "Artist, album name and slug are required" });
+    }
+    const duplicateSlug = await albumsCollection.findOne({
+      slug: newAlbum.slug,
+    });
+    if (duplicateSlug) {
+      return res.status(409).json({ message: "Album slug already exists" });
+    }
+    const result = await albumsCollection.insertOne(newAlbum);
+    console.log(
+      `Total vinyl records: ${await albumsCollection.countDocuments()}`,
+    );
+    res.status(201).json({ ...newAlbum, _id: result.insertedId });
+  } catch {
+    res.status(500).json({ message: "Failed to create new album." });
   }
-  const duplicateSlug = albums.some((album) => album.slug === newAlbum.slug);
-  if (duplicateSlug) {
-    return res.status(409).json({ message: "Album slug already exists" });
-  }
-  albums.push(newAlbum);
-  console.log(`Total vinyl records: ${albums.length}`);
-  res.status(201).json(newAlbum);
 });
 
-app.patch("/api/albums/:slug", (req, res) => {
-  const slug = req.params.slug;
-  const selectedAlbum = albums.find((album) => album.slug === slug);
-  if (!selectedAlbum) {
-    return res.status(404).json({ message: "Album not found" });
-  }
-  const updates = req.body;
-  if (
-    (updates.artist !== undefined &&
-      (typeof updates.artist !== "string" || updates.artist.trim() === "")) ||
-    (updates.albumName !== undefined &&
-      (typeof updates.albumName !== "string" ||
-        updates.albumName.trim() === ""))
-  ) {
-    return res
-      .status(400)
-      .json({ message: "Artist and album name must be nonempty strings" });
-  }
+app.patch("/api/albums/:slug", async (req, res) => {
+  try {
+    const slug = req.params.slug;
+    const selectedAlbum = await albumsCollection.findOne({ slug });
 
-  Object.assign(selectedAlbum, updates);
-  res.status(200).json(selectedAlbum);
+    if (!selectedAlbum) {
+      return res.status(404).json({ message: "Album not found" });
+    }
+    const updates = req.body;
+    if (!updates || typeof updates !== "object" || Array.isArray(updates)) {
+      return res.status(400).json({
+        message: "Updates is missing, null, an array, or not an object.",
+      });
+    }
+    if (
+      (updates.artist !== undefined &&
+        (typeof updates.artist !== "string" || updates.artist.trim() === "")) ||
+      (updates.albumName !== undefined &&
+        (typeof updates.albumName !== "string" ||
+          updates.albumName.trim() === ""))
+    ) {
+      return res
+        .status(400)
+        .json({ message: "Artist and album name must be nonempty strings" });
+    }
+
+    const allowedUpdates = {};
+
+    if (updates.artist !== undefined) {
+      allowedUpdates.artist = updates.artist;
+    }
+    if (updates.albumName !== undefined) {
+      allowedUpdates.albumName = updates.albumName;
+    }
+    if (Object.keys(allowedUpdates).length === 0) {
+      return res.status(400).json({ message: "No valid fields to update" });
+    }
+    const result = await albumsCollection.updateOne(
+      { slug },
+      { $set: allowedUpdates },
+    );
+
+    if (result.matchedCount === 0) {
+      return res.status(404).json({ message: "Album not found" });
+    }
+    const updatedAlbum = await albumsCollection.findOne({ slug });
+    res.status(200).json(updatedAlbum);
+  } catch (error) {
+    console.error("There was a problem", error);
+    res.status(500).json({ message: "The album could not be updated" });
+  }
 });
 
-app.delete("/api/albums/:slug", (req, res) => {
-  const slug = req.params.slug;
-  const selectedAlbum = albums.find((album) => album.slug === slug);
-  if (!selectedAlbum) {
-    return res.status(404).json({ message: "Album not found" });
+app.delete("/api/albums/:slug", async (req, res) => {
+  try {
+    const slug = req.params.slug;
+    const result = await albumsCollection.deleteOne({ slug });
+    if (result.deletedCount === 0) {
+      return res.status(404).json({ message: "Album not found" });
+    }
+    res.status(200).json({ message: "Album deleted successfully" });
+  } catch (error) {
+    console.error("Album could not be deleted", error);
+    res.status(500).json({ message: "Could not delete the selected album." });
   }
-  albums = albums.filter((album) => album.slug !== selectedAlbum.slug);
-  console.log(`Total vinyl records ${albums.length}`);
-  res.status(200).json({ message: "Album deleted successfully" });
 });
+
+const db = await connectDB();
+const albumsCollection = db.collection("albums");
+const documentCount = await albumsCollection.countDocuments();
+
+console.log(`MongoDB album count: ${documentCount}`);
 
 app.listen(PORT, () =>
   console.log(`Server is running on http://localhost:${PORT}`),

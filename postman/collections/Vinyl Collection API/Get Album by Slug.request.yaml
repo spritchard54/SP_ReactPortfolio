@@ -1,4 +1,4 @@
-›$kind: http-request
+$kind: http-request
 url: "{{baseUrl}}/api/albums/:slug"
 method: GET
 pathVariables:
