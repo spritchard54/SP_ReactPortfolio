@@ -1,6 +1,7 @@
 import { MongoClient } from "mongodb";
 import express from "express";
 import process from "node:process";
+import cors from "cors";
 
 const PORT = process.env.PORT || 3001;
 const MONGODB_URI = process.env.MONGODB_URI;
@@ -23,6 +24,12 @@ const connectDB = async () => {
 const app = express();
 
 app.use(express.json());
+
+app.use(
+  cors({
+    origin: "http://localhost:5173",
+  }),
+);
 
 app.get("/api/health", (req, res) =>
   res.json({ status: "ok", message: "Vinyl API is running" }),

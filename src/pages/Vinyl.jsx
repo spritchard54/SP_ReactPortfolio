@@ -1,4 +1,4 @@
-import vinylRecords from "../data/vinylRecords.json";
+import { getAllAlbums } from "../services/vinylApi";
 import { useState, useRef, useEffect } from "react";
 import { useSearchParams, useLocation } from "react-router-dom";
 
@@ -14,6 +14,9 @@ function Vinyl() {
   const [artistDropdownOpen, setArtistDropdownOpen] = useState(false);
   const [highlightedIndex, setHighlightedIndex] = useState(-1);
   const [revealedAlbums, setRevealedAlbums] = useState([]);
+  const [vinylRecords, setVinylRecords] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
 
   const artistDropdownRef = useRef(null);
   const artistListRef = useRef(null);
@@ -21,6 +24,20 @@ function Vinyl() {
   const revealAlbum = (slug) => {
     setRevealedAlbums((prev) => [...prev, slug]);
   };
+
+  useEffect(() => {
+    const loadAlbums = async () => {
+      try {
+        const albums = await getAllAlbums();
+        setVinylRecords(albums);
+      } catch {
+        setError("Could not load vinyl collection.");
+      } finally {
+        setLoading(false);
+      }
+    };
+    loadAlbums();
+  }, []);
 
   useEffect(() => {
     const handleClickOutside = (event) => {
@@ -83,13 +100,7 @@ function Vinyl() {
   };
 
   const getReleaseYear = (originalReleaseDate) => {
-    const dateValue = originalReleaseDate.$date;
-
-    if (typeof dateValue === "string") {
-      return new Date(dateValue).getFullYear();
-    }
-
-    return new Date(Number(dateValue.$numberLong)).getFullYear();
+    return new Date(originalReleaseDate).getUTCFullYear();
   };
 
   const decades = [
@@ -133,6 +144,13 @@ function Vinyl() {
   ).length;
 
   const totalRecords = myCollectionCount + extCollectionCount;
+
+  if (loading) {
+    return <p>Loading Albums...</p>;
+  }
+  if (error) {
+    return <p>Error: {error}</p>;
+  }
 
   return (
     // Bootstrap container adds responsive spacing and layout.
@@ -297,7 +315,7 @@ function Vinyl() {
               revealAlbum={revealAlbum}
               locationSearch={location.search}
               releaseYear={getReleaseYear}
-              key={record._id.$oid}
+              key={record._id}
             />
           ))}
       </div>
