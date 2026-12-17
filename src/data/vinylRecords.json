@@ -1276,17 +1276,27 @@
     "artist": "Beastie Boys",
     "albumName": "Hello Nasty",
     "style": [
-      "Hop-Hop"
+      "Alternative Hip Hop",
+      "Experimental Hip Hop",
+      "Instrumental",
+      "Funk",
+      "Electro",
+      "Dub"
     ],
-    "catalogNumber": "5099969423918",
-    "label": "Capitol Records",
+    "catalogNumber": "509996 94239 18",
+    "label": [
+      "Grand Royal",
+      "Capitol Records"
+    ],
     "artwork": "https://res.cloudinary.com/dpir0th3m/image/upload/v1782586849/bb-hellonasty_uvizbn",
     "genre": [
       "Hip-Hop",
-      "Electronic"
+      "Electronic",
+      "Funk / Soul",
+      "Rock"
     ],
     "upc": "5099969423918",
-    "discogsLink": "https://www.discogs.com/release/2072731-Beastie-Boys-Hello-Nasty",
+    "discogsLink": "",
     "originalReleaseDate": {
       "$date": "1998-07-14T00:00:00.000Z"
     },
@@ -1330,7 +1340,45 @@
       "collectionStatus": "My Collection",
       "owner": null
     },
-    "userNotes": [],
+    "userNotes": [
+      "Hello Nasty is the fifth studio album by Beastie Boys, originally released on July 14, 1998, through Grand Royal and Capitol Records.",
+      "Beastie Boys consisted of Michael Diamond (Mike D), Adam Yauch (MCA), and Adam Horovitz (Ad-Rock).",
+      "The album followed Ill Communication, released in 1994, marking a four-year gap between studio albums.",
+      "Hello Nasty debuted at number one on the Billboard 200.",
+      "The album sold approximately 681,000 copies in the United States during its first week of release.",
+      "Hello Nasty was certified triple platinum in the United States.",
+      "The album won the Grammy Award for Best Alternative Music Performance in 1999.",
+      "Intergalactic won the Grammy Award for Best Rap Performance by a Duo or Group at the same ceremony.",
+      "The two Grammy awards demonstrated the group's ability to achieve recognition across both hip hop and alternative music categories.",
+      "Hello Nasty marked the introduction of Mix Master Mike as the group's DJ on a studio album.",
+      "Mix Master Mike was a prominent turntablist associated with the influential DJ collective Invisibl Skratch Piklz.",
+      "Three MC's and One DJ showcases Mix Master Mike's turntablism alongside the three members' vocal performances.",
+      "The music video for Three MC's and One DJ features a performance in the group's recording space.",
+      "Intergalactic became one of the group's most recognizable singles, combining futuristic electronic sounds with old-school hip hop.",
+      "The Intergalactic music video was directed by Adam Yauch under his filmmaking pseudonym Nathanial Hörnblowér.",
+      "The Intergalactic video draws inspiration from Japanese giant-monster and science-fiction films.",
+      "Body Movin' was also released as a single and received a well-known remix by British electronic musician Fatboy Slim.",
+      "The Body Movin' music video incorporates footage from the 1968 Italian action film Danger: Diabolik.",
+      "The album was produced by Beastie Boys and their longtime collaborator Mario Caldato Jr.",
+      "Mario Caldato Jr. also worked extensively with the group on Paul's Boutique, Check Your Head, and Ill Communication.",
+      "Hello Nasty combines sample-based hip hop with electronic experimentation, funk, instrumental performances, dub, and melodic songwriting.",
+      "The album contains twenty-two tracks with a total running time of approximately sixty-seven minutes.",
+      "Song for Junior is an instrumental composition that highlights the group's interest in Latin-influenced funk and live instrumentation.",
+      "I Don't Know features guest vocals from Miho Hatori of the Japanese-American musical group Cibo Matto.",
+      "Dr. Lee, PhD features Jamaican producer and dub pioneer Lee Scratch Perry.",
+      "Lee Scratch Perry's contribution reflects the group's longstanding interest in reggae and Jamaican dub production.",
+      "The album's title was inspired by the telephone greeting used at the group's publicity firm, Nasty Little Man.",
+      "The distinctive cover depicts the three group members inside a sardine tin, continuing their tradition of humorous and unconventional album artwork.",
+      "The album was remastered and reissued in 2009 as part of a broader Beastie Boys catalog reissue campaign.",
+      "The 2009 deluxe edition included additional recordings, remixes, and previously unreleased material.",
+      "This standard double-LP edition preserves the original twenty-two-track album rather than including the deluxe bonus material.",
+      "This copy carries Chris Bellman's CB signature on all four sides.",
+      "Chris Bellman is a respected mastering and lacquer-cutting engineer whose initials appear on numerous modern vinyl releases and audiophile reissues.",
+      "The Pallas USA markings and manufacturing numbers identify this copy as a later pressing associated with the 2009 remastered edition.",
+      "The 2022 pressing retains the original 1998 copyright information and artwork while using later vinyl manufacturing identifiers.",
+      "This copy is cataloged as a reissue rather than an original 1998 pressing or an original 2009 remastered pressing.",
+      "The physical pressing was reexamined in December 2026 to improve the accuracy and completeness of the original collection database entry."
+    ],
     "condition": {
       "media": "",
       "sleeve": ""
@@ -1338,32 +1386,76 @@
     "purchase": {
       "price": null,
       "date": null,
-      "location": null
+      "location": null,
+      "purchaseCondition": "New"
     },
     "pressing": {
-      "country": "",
-      "released": "",
-      "format": "",
-      "color": "",
+      "country": "US",
+      "released": "2022",
+      "format": "2 × LP, Album, Reissue, Remastered, Stereo",
+      "speed": "33 ⅓ RPM",
+      "color": "Black",
       "weight": "",
-      "jacket": "",
-      "pressingPlant": "",
-      "masteringStudio": "",
-      "masteringEngineer": "",
-      "cuttingEngineer": "",
-      "matrix": {},
-      "notes": [],
-      "manufacturedIn": "",
-      "speed": ""
+      "jacket": "Gatefold",
+      "pressingPlant": "Schallplattenfabrik Pallas GmbH, Diepholz, Germany",
+      "masteringStudio": "Bernie Grundman Mastering, Hollywood, California (lacquer cutting)",
+      "masteringEngineer": "Chris Bellman (vinyl mastering)",
+      "cuttingEngineer": "Chris Bellman",
+      "matrix": {
+        "sideA": {
+          "runout": "5099969423918-A Re1 CB -58299- P. USA"
+        },
+        "sideB": {
+          "runout": "5099969423918-B Re1 CB -58299- P. USA"
+        },
+        "sideC": {
+          "runout": "5099969423918-C Re1 CB -58300- P. USA"
+        },
+        "sideD": {
+          "runout": "5099969423918-D Re1 CB -58300- P. USA"
+        }
+      },
+      "notes": [
+        "2022 Pallas repress of the 2009 remastered double-LP edition of Hello Nasty.",
+        "The spine displays catalog number 50996 94239 18, Grand Royal, Capitol Records LLC, and Music from EMI.",
+        "The printed jacket barcode reads 5 099969 423918.",
+        "The back cover credits Beastie Boys and Mario Caldato, Jr. as producers.",
+        "The back cover displays a 1998 phonographic copyright and copyright credit attributed to Capitol Records LLC and Beastie Boys.",
+        "The back cover identifies Capitol Records LLC at 1750 Vine Street, Hollywood, California 90028.",
+        "The back cover explicitly states Printed in U.S.A.",
+        "The 1998 copyright date refers to the original album and does not establish the manufacturing date of this vinyl edition.",
+        "Both records are pressed on standard black vinyl.",
+        "The album is housed in a gatefold jacket.",
+        "All four runouts contain the catalog number 5099969423918 followed by their respective side identifiers.",
+        "All four runouts include the Re1 revision identifier.",
+        "All four runouts include the CB signature associated with mastering and lacquer-cutting engineer Chris Bellman.",
+        "Chris Bellman is associated with Bernie Grundman Mastering in Hollywood, California.",
+        "Sides A and B share Pallas manufacturing number 58299.",
+        "Sides C and D share Pallas manufacturing number 58300.",
+        "All four sides contain the P. USA manufacturing identifier.",
+        "The P. USA markings identify the manufacturing partnership involving Pallas USA and Schallplattenfabrik Pallas GmbH.",
+        "The Pallas manufacturing numbers 58299 and 58300 are documented on the 2022 U.S. repress.",
+        "The records were likely pressed at the Pallas manufacturing facility in Diepholz, Germany.",
+        "The Printed in U.S.A. statement refers to the jacket and should not be interpreted as proof that the records were pressed in the United States.",
+        "The 2009 and 2022 editions share the same commercial barcode and catalog number.",
+        "The Pallas manufacturing numbers distinguish this copy from the documented 2009 RTI pressing with 18432-series matrix numbers.",
+        "The 2022 release attribution is strongly supported by the manufacturing identifiers, although the exact pressing date of this individual copy is unknown.",
+        "The original album mastering credits include Howie Weinberg and Andy VanDette at Masterdisk.",
+        "The original album mastering credits are distinct from Chris Bellman's lacquer-cutting work for the remastered vinyl edition.",
+        "The complete twenty-two-track sequence and distribution across four sides were verified against the owner's back-cover photograph.",
+        "The vinyl weight has not been measured or independently confirmed.",
+        "An exact Discogs release URL matching all four runouts and the U.S. jacket variation has not been independently verified."
+      ],
+      "manufacturedIn": "Germany (likely)"
     },
     "pressingStatus": {
-      "classification": "Unverified",
+      "classification": "Reissue",
       "originalReleaseYear": 1998,
-      "vinylReleaseYear": null,
-      "isOriginalRelease": null,
-      "isFirstVinylPressing": null,
-      "isReissue": null,
-      "confidence": "Unknown"
+      "vinylReleaseYear": 2022,
+      "isOriginalRelease": false,
+      "isFirstVinylPressing": false,
+      "isReissue": true,
+      "confidence": "High"
     }
   },
   {
