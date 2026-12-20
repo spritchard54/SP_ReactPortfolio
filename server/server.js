@@ -6,6 +6,30 @@ import cors from "cors";
 const PORT = process.env.PORT || 3001;
 const MONGODB_URI = process.env.MONGODB_URI;
 const MONGODB_DB_NAME = process.env.MONGODB_DB_NAME;
+const CLIENT_ORIGIN = process.env.CLIENT_ORIGIN;
+const NODE_ENV = process.env.NODE_ENV;
+const ALLOW_WRITE_OPERATIONS =
+  process.env.ALLOW_WRITE_OPERATIONS === "true" && NODE_ENV === "development";
+
+if (!MONGODB_URI) {
+  throw new Error("MONGODB_URI is required.");
+}
+if (!MONGODB_DB_NAME) {
+  throw new Error("MONGODB_DB_NAME is required.");
+}
+if (!CLIENT_ORIGIN) {
+  throw new Error("CLIENT_ORIGIN is required.");
+}
+if (!NODE_ENV) {
+  throw new Error("NODE_ENV is required.");
+}
+
+const validEnvironments = ["development", "production"];
+
+if (!validEnvironments.includes(NODE_ENV)) {
+  throw new Error("NODE_ENV must be development or production.");
+}
+
 const client = new MongoClient(MONGODB_URI);
 
 const connectDB = async () => {
@@ -27,9 +51,23 @@ app.use(express.json());
 
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: CLIENT_ORIGIN,
   }),
 );
+
+app.use((req, res, next) => {
+  const writeMethods = ["POST", "PUT", "PATCH", "DELETE"];
+
+  const isWriteOperation = writeMethods.includes(req.method);
+
+  if (isWriteOperation && !ALLOW_WRITE_OPERATIONS) {
+    return res.status(403).json({
+      message: "Write operations are disabled.",
+    });
+  }
+
+  next();
+});
 
 app.get("/api/health", (req, res) =>
   res.json({ status: "ok", message: "Vinyl API is running" }),
