@@ -287,9 +287,9 @@
       "sleeve": ""
     },
     "purchase": {
-      "price": null,
+      "price": 27.99,
       "date": null,
-      "location": null
+      "location": "The Rock Shop, Plymouth Meeting, PA"
     },
     "pressing": {
       "country": "",
@@ -331,7 +331,7 @@
     "catalogNumber": "ALIVE 0044-1",
     "label": "Alive Records",
     "originalReleaseDate": {
-      "$date": "2003-05-14T00:00:00.000Z"
+      "$date": "2002-05-14T00:00:00.000Z"
     },
     "slug": "the-black-keys-the-big-come-up",
     "sides": {
@@ -368,9 +368,9 @@
       "sleeve": ""
     },
     "purchase": {
-      "price": null,
+      "price": 29.99,
       "date": null,
-      "location": null
+      "location": "The Rock Shop"
     },
     "pressing": {
       "country": "",
@@ -699,7 +699,7 @@
       "sleeve": ""
     },
     "purchase": {
-      "price": null,
+      "price": 24.99,
       "date": null,
       "location": null
     },
@@ -960,9 +960,11 @@
       "sleeve": ""
     },
     "purchase": {
-      "price": null,
-      "date": null,
-      "location": null
+      "price": 27.99,
+      "date": {
+        "$date": "2023-07-09T04:00:00.000Z"
+      },
+      "location": "Long In the Tooth Records"
     },
     "pressing": {
       "country": "",
@@ -1139,7 +1141,7 @@
       "sleeve": ""
     },
     "purchase": {
-      "price": null,
+      "price": 29.99,
       "date": null,
       "location": null
     },
@@ -1155,7 +1157,9 @@
       "masteringEngineer": "",
       "cuttingEngineer": "",
       "matrix": {},
-      "notes": [],
+      "notes": [
+        "Made in Netherlands"
+      ],
       "manufacturedIn": "",
       "speed": ""
     },
@@ -2507,8 +2511,8 @@
     },
     "purchase": {
       "date": null,
-      "price": null,
-      "location": ""
+      "price": 49.99,
+      "location": "The Rockshop"
     },
     "userNotes": "",
     "slug": "the-black-keys-brothers",
@@ -4094,7 +4098,9 @@
       "sleeve": ""
     },
     "purchase": {
-      "date": null,
+      "date": {
+        "$date": "2023-07-09T04:00:00.000Z"
+      },
       "price": 41.99,
       "location": "Long In The Tooth Records"
     },
@@ -4200,7 +4206,7 @@
     },
     "purchase": {
       "date": null,
-      "price": null,
+      "price": 26.99,
       "location": "Repo Records"
     },
     "userNotes": "Purchase store is based on recollection and has not been confirmed.",
@@ -4851,9 +4857,9 @@
       "sleeve": ""
     },
     "purchase": {
-      "price": null,
+      "price": 26.99,
       "date": null,
-      "location": ""
+      "location": "Latchkey Records"
     },
     "userNotes": [],
     "slug": "portugal-the-man-woodstock",
@@ -5716,9 +5722,9 @@
       "sleeve": ""
     },
     "purchase": {
-      "price": null,
+      "price": 22.99,
       "date": null,
-      "location": ""
+      "location": "Long In the Tooth Records"
     },
     "userNotes": [
       "Features backing by The Jon Spencer Blues Explosion.",
@@ -6371,9 +6377,9 @@
       "sleeve": ""
     },
     "purchase": {
-      "price": null,
+      "price": 39.99,
       "date": null,
-      "location": ""
+      "location": "Latchkey Records"
     },
     "userNotes": [
       "Second LP includes demos, alternate versions, and previously unreleased recordings.",
@@ -6812,9 +6818,9 @@
       "sleeve": ""
     },
     "purchase": {
-      "price": null,
+      "price": 27.99,
       "date": null,
-      "location": ""
+      "location": "Latchkey Records"
     },
     "userNotes": [
       "The soundtrack pairs prominent early-1990s rock and metal artists with hip-hop artists on every track."
