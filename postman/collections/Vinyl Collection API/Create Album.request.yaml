@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{baseUrl}}/api/albums"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "artist": "Test Artist",
+        "albumName": "Test Album",
+        "slug": "test-artist-test-album"
+    }
+order: 4000

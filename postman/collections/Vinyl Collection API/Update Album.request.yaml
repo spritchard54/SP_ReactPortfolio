@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/api/albums/:slug"
+method: PATCH
+queryParams:
+  - key: ""
+    value: ""
+    disabled: true
+    description: ""
+pathVariables:
+  slug: test-artist-test-album
+body:
+  type: json
+  content: |-
+    {
+      "albumName": "Updated Test Album"
+    }
+order: 5000
