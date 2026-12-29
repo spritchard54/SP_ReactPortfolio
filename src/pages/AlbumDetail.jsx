@@ -1,12 +1,37 @@
-import vinylRecords from "../data/vinylRecords.json";
+import { getAllAlbums } from "../services/vinylApi";
+import { useState, useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link, useParams, useLocation } from "react-router-dom";
 
 export default function AlbumDetail() {
   const { albumSlug } = useParams();
   const location = useLocation();
+  const [vinylRecords, setVinylRecords] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
+
+  useEffect(() => {
+    const loadAlbums = async () => {
+      try {
+        const albums = await getAllAlbums();
+        setVinylRecords(albums);
+      } catch {
+        setError("Could not load vinyl collection.");
+      } finally {
+        setLoading(false);
+      }
+    };
+    loadAlbums();
+  }, []);
 
   const album = vinylRecords.find((item) => item.slug === albumSlug);
+
+  if (loading) {
+    return <p>Loading Albums...</p>;
+  }
+  if (error) {
+    return <p>Error: {error}</p>;
+  }
 
   if (!album) {
     return (
